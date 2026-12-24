@@ -1,0 +1,304 @@
+device: mps
+CNN mean/std: [0.7171086072921753, 0.7171086072921753, 0.7171086072921753] [0.06442023813724518, 0.06442023813724518, 0.06442023813724518]
+[cnn_noaug_bs16] epoch 01/50 train_loss=1.9092 val_loss=1.5851 train_acc=0.304 val_acc=0.467 val_f1=0.382
+[cnn_noaug_bs16] epoch 02/50 train_loss=1.5116 val_loss=1.3410 train_acc=0.440 val_acc=0.522 val_f1=0.485
+[cnn_noaug_bs16] epoch 03/50 train_loss=1.4083 val_loss=1.2941 train_acc=0.479 val_acc=0.486 val_f1=0.466
+[cnn_noaug_bs16] epoch 04/50 train_loss=1.2572 val_loss=1.2119 train_acc=0.549 val_acc=0.536 val_f1=0.513
+[cnn_noaug_bs16] epoch 05/50 train_loss=1.1626 val_loss=1.0989 train_acc=0.582 val_acc=0.583 val_f1=0.546
+[cnn_noaug_bs16] epoch 06/50 train_loss=1.1288 val_loss=0.9735 train_acc=0.607 val_acc=0.617 val_f1=0.588
+[cnn_noaug_bs16] epoch 07/50 train_loss=1.0682 val_loss=0.9182 train_acc=0.607 val_acc=0.678 val_f1=0.676
+[cnn_noaug_bs16] epoch 08/50 train_loss=1.0236 val_loss=0.9092 train_acc=0.628 val_acc=0.683 val_f1=0.665
+[cnn_noaug_bs16] epoch 09/50 train_loss=0.9699 val_loss=0.8801 train_acc=0.640 val_acc=0.697 val_f1=0.690
+[cnn_noaug_bs16] epoch 10/50 train_loss=0.9045 val_loss=0.7839 train_acc=0.674 val_acc=0.742 val_f1=0.735
+[cnn_noaug_bs16] epoch 11/50 train_loss=0.8790 val_loss=0.8755 train_acc=0.675 val_acc=0.719 val_f1=0.712
+[cnn_noaug_bs16] epoch 12/50 train_loss=0.8202 val_loss=0.8606 train_acc=0.726 val_acc=0.703 val_f1=0.665
+[cnn_noaug_bs16] epoch 13/50 train_loss=0.7933 val_loss=0.7376 train_acc=0.701 val_acc=0.758 val_f1=0.750
+[cnn_noaug_bs16] epoch 14/50 train_loss=0.7560 val_loss=0.7428 train_acc=0.724 val_acc=0.753 val_f1=0.746
+[cnn_noaug_bs16] epoch 15/50 train_loss=0.7363 val_loss=0.7948 train_acc=0.714 val_acc=0.725 val_f1=0.729
+[cnn_noaug_bs16] epoch 16/50 train_loss=0.7507 val_loss=0.8201 train_acc=0.725 val_acc=0.711 val_f1=0.685
+[cnn_noaug_bs16] epoch 17/50 train_loss=0.7026 val_loss=1.3474 train_acc=0.751 val_acc=0.553 val_f1=0.512
+[cnn_noaug_bs16] epoch 18/50 train_loss=0.7503 val_loss=0.8420 train_acc=0.703 val_acc=0.697 val_f1=0.677
+[cnn_noaug_bs16] epoch 19/50 train_loss=0.7334 val_loss=0.8481 train_acc=0.733 val_acc=0.756 val_f1=0.755
+[cnn_noaug_bs16] epoch 20/50 train_loss=0.7209 val_loss=0.8169 train_acc=0.733 val_acc=0.744 val_f1=0.740
+[cnn_noaug_bs16] epoch 21/50 train_loss=0.5969 val_loss=0.7913 train_acc=0.800 val_acc=0.767 val_f1=0.767
+[cnn_noaug_bs16] epoch 22/50 train_loss=0.6337 val_loss=0.7199 train_acc=0.778 val_acc=0.739 val_f1=0.727
+[cnn_noaug_bs16] epoch 23/50 train_loss=0.6211 val_loss=0.6863 train_acc=0.792 val_acc=0.769 val_f1=0.766
+[cnn_noaug_bs16] epoch 24/50 train_loss=0.6369 val_loss=0.7498 train_acc=0.772 val_acc=0.725 val_f1=0.717
+[cnn_noaug_bs16] epoch 25/50 train_loss=0.5874 val_loss=0.6965 train_acc=0.790 val_acc=0.750 val_f1=0.746
+[cnn_noaug_bs16] epoch 26/50 train_loss=0.6268 val_loss=0.6580 train_acc=0.776 val_acc=0.789 val_f1=0.780
+[cnn_noaug_bs16] epoch 27/50 train_loss=0.5507 val_loss=0.7785 train_acc=0.793 val_acc=0.778 val_f1=0.782
+[cnn_noaug_bs16] epoch 28/50 train_loss=0.5256 val_loss=0.6527 train_acc=0.810 val_acc=0.783 val_f1=0.773
+[cnn_noaug_bs16] epoch 29/50 train_loss=0.5703 val_loss=0.6995 train_acc=0.785 val_acc=0.775 val_f1=0.770
+[cnn_noaug_bs16] epoch 30/50 train_loss=0.5177 val_loss=0.6782 train_acc=0.803 val_acc=0.783 val_f1=0.771
+[cnn_noaug_bs16] epoch 31/50 train_loss=0.5102 val_loss=0.8549 train_acc=0.826 val_acc=0.750 val_f1=0.736
+[cnn_noaug_bs16] epoch 32/50 train_loss=0.5149 val_loss=0.7432 train_acc=0.818 val_acc=0.739 val_f1=0.741
+[cnn_noaug_bs16] epoch 33/50 train_loss=0.4683 val_loss=0.6722 train_acc=0.826 val_acc=0.764 val_f1=0.758
+[cnn_noaug_bs16] epoch 34/50 train_loss=0.4716 val_loss=0.6616 train_acc=0.826 val_acc=0.767 val_f1=0.763
+[cnn_noaug_bs16] epoch 35/50 train_loss=0.4567 val_loss=0.6067 train_acc=0.815 val_acc=0.808 val_f1=0.810
+[cnn_noaug_bs16] epoch 36/50 train_loss=0.4362 val_loss=0.6618 train_acc=0.842 val_acc=0.819 val_f1=0.815
+[cnn_noaug_bs16] epoch 37/50 train_loss=0.4328 val_loss=0.6138 train_acc=0.851 val_acc=0.831 val_f1=0.828
+[cnn_noaug_bs16] epoch 38/50 train_loss=0.4386 val_loss=0.6202 train_acc=0.850 val_acc=0.811 val_f1=0.810
+[cnn_noaug_bs16] epoch 39/50 train_loss=0.4773 val_loss=0.7023 train_acc=0.825 val_acc=0.772 val_f1=0.770
+[cnn_noaug_bs16] epoch 40/50 train_loss=0.4365 val_loss=0.7777 train_acc=0.844 val_acc=0.775 val_f1=0.777
+[cnn_noaug_bs16] epoch 41/50 train_loss=0.4397 val_loss=0.7207 train_acc=0.850 val_acc=0.756 val_f1=0.760
+[cnn_noaug_bs16] epoch 42/50 train_loss=0.4440 val_loss=0.7004 train_acc=0.840 val_acc=0.778 val_f1=0.765
+[cnn_noaug_bs16] epoch 43/50 train_loss=0.4621 val_loss=0.8132 train_acc=0.849 val_acc=0.767 val_f1=0.763
+[cnn_noaug_bs16] epoch 44/50 train_loss=0.3680 val_loss=0.6398 train_acc=0.863 val_acc=0.781 val_f1=0.774
+[cnn_noaug_bs16] epoch 45/50 train_loss=0.3648 val_loss=0.8309 train_acc=0.871 val_acc=0.789 val_f1=0.788
+[cnn_noaug_bs16] early stopping на эпохе 45, best=37
+== cnn_noaug_bs16 test acc=0.814 macroF1=0.811 best_epoch=37
+[cnn_noaug_bs64] epoch 01/50 train_loss=1.9456 val_loss=1.8396 train_acc=0.321 val_acc=0.367 val_f1=0.288
+[cnn_noaug_bs64] epoch 02/50 train_loss=1.6450 val_loss=1.5943 train_acc=0.424 val_acc=0.447 val_f1=0.363
+[cnn_noaug_bs64] epoch 03/50 train_loss=1.4242 val_loss=1.3469 train_acc=0.518 val_acc=0.550 val_f1=0.518
+[cnn_noaug_bs64] epoch 04/50 train_loss=1.2961 val_loss=1.2221 train_acc=0.537 val_acc=0.550 val_f1=0.516
+[cnn_noaug_bs64] epoch 05/50 train_loss=1.1771 val_loss=1.1365 train_acc=0.575 val_acc=0.594 val_f1=0.580
+[cnn_noaug_bs64] epoch 06/50 train_loss=1.1497 val_loss=1.0479 train_acc=0.599 val_acc=0.633 val_f1=0.621
+[cnn_noaug_bs64] epoch 07/50 train_loss=1.0555 val_loss=1.0676 train_acc=0.644 val_acc=0.617 val_f1=0.609
+[cnn_noaug_bs64] epoch 08/50 train_loss=1.0046 val_loss=1.0351 train_acc=0.649 val_acc=0.583 val_f1=0.565
+[cnn_noaug_bs64] epoch 09/50 train_loss=0.9778 val_loss=0.9363 train_acc=0.646 val_acc=0.672 val_f1=0.671
+[cnn_noaug_bs64] epoch 10/50 train_loss=0.9105 val_loss=0.8837 train_acc=0.697 val_acc=0.697 val_f1=0.698
+[cnn_noaug_bs64] epoch 11/50 train_loss=0.8494 val_loss=0.8605 train_acc=0.700 val_acc=0.700 val_f1=0.700
+[cnn_noaug_bs64] epoch 12/50 train_loss=0.8027 val_loss=0.8485 train_acc=0.713 val_acc=0.719 val_f1=0.717
+[cnn_noaug_bs64] epoch 13/50 train_loss=0.8407 val_loss=0.8266 train_acc=0.701 val_acc=0.722 val_f1=0.717
+[cnn_noaug_bs64] epoch 14/50 train_loss=0.7825 val_loss=0.7994 train_acc=0.718 val_acc=0.708 val_f1=0.700
+[cnn_noaug_bs64] epoch 15/50 train_loss=0.7077 val_loss=0.8802 train_acc=0.757 val_acc=0.719 val_f1=0.717
+[cnn_noaug_bs64] epoch 16/50 train_loss=0.7456 val_loss=0.7864 train_acc=0.729 val_acc=0.750 val_f1=0.743
+[cnn_noaug_bs64] epoch 17/50 train_loss=0.6695 val_loss=0.7797 train_acc=0.781 val_acc=0.747 val_f1=0.747
+[cnn_noaug_bs64] epoch 18/50 train_loss=0.6880 val_loss=0.8073 train_acc=0.753 val_acc=0.739 val_f1=0.734
+[cnn_noaug_bs64] epoch 19/50 train_loss=0.7132 val_loss=0.8455 train_acc=0.750 val_acc=0.750 val_f1=0.743
+[cnn_noaug_bs64] epoch 20/50 train_loss=0.6349 val_loss=0.8030 train_acc=0.787 val_acc=0.736 val_f1=0.737
+[cnn_noaug_bs64] epoch 21/50 train_loss=0.6268 val_loss=0.7306 train_acc=0.783 val_acc=0.764 val_f1=0.760
+[cnn_noaug_bs64] epoch 22/50 train_loss=0.6334 val_loss=0.6816 train_acc=0.789 val_acc=0.778 val_f1=0.775
+[cnn_noaug_bs64] epoch 23/50 train_loss=0.6139 val_loss=0.9406 train_acc=0.796 val_acc=0.675 val_f1=0.655
+[cnn_noaug_bs64] epoch 24/50 train_loss=0.6299 val_loss=0.9585 train_acc=0.783 val_acc=0.672 val_f1=0.641
+[cnn_noaug_bs64] epoch 25/50 train_loss=0.5804 val_loss=0.7849 train_acc=0.807 val_acc=0.717 val_f1=0.716
+[cnn_noaug_bs64] epoch 26/50 train_loss=0.5627 val_loss=0.7540 train_acc=0.824 val_acc=0.758 val_f1=0.749
+[cnn_noaug_bs64] epoch 27/50 train_loss=0.5600 val_loss=0.6622 train_acc=0.806 val_acc=0.769 val_f1=0.764
+[cnn_noaug_bs64] epoch 28/50 train_loss=0.4996 val_loss=0.6494 train_acc=0.824 val_acc=0.778 val_f1=0.769
+[cnn_noaug_bs64] epoch 29/50 train_loss=0.5574 val_loss=0.7094 train_acc=0.796 val_acc=0.753 val_f1=0.752
+[cnn_noaug_bs64] epoch 30/50 train_loss=0.5164 val_loss=0.7071 train_acc=0.818 val_acc=0.772 val_f1=0.751
+[cnn_noaug_bs64] early stopping на эпохе 30, best=22
+== cnn_noaug_bs64 test acc=0.787 macroF1=0.782 best_epoch=22
+[cnn_noaug_dropout02] epoch 01/50 train_loss=1.8522 val_loss=1.6000 train_acc=0.365 val_acc=0.469 val_f1=0.391
+[cnn_noaug_dropout02] epoch 02/50 train_loss=1.4689 val_loss=1.3110 train_acc=0.474 val_acc=0.525 val_f1=0.473
+[cnn_noaug_dropout02] epoch 03/50 train_loss=1.2578 val_loss=1.2042 train_acc=0.546 val_acc=0.569 val_f1=0.540
+[cnn_noaug_dropout02] epoch 04/50 train_loss=1.1293 val_loss=1.1476 train_acc=0.600 val_acc=0.589 val_f1=0.565
+[cnn_noaug_dropout02] epoch 05/50 train_loss=1.0450 val_loss=1.1054 train_acc=0.619 val_acc=0.617 val_f1=0.576
+[cnn_noaug_dropout02] epoch 06/50 train_loss=1.0147 val_loss=0.9789 train_acc=0.642 val_acc=0.653 val_f1=0.648
+[cnn_noaug_dropout02] epoch 07/50 train_loss=0.9295 val_loss=0.9248 train_acc=0.672 val_acc=0.675 val_f1=0.652
+[cnn_noaug_dropout02] epoch 08/50 train_loss=0.8903 val_loss=1.0697 train_acc=0.674 val_acc=0.636 val_f1=0.616
+[cnn_noaug_dropout02] epoch 09/50 train_loss=0.8206 val_loss=0.8363 train_acc=0.693 val_acc=0.722 val_f1=0.713
+[cnn_noaug_dropout02] epoch 10/50 train_loss=0.7504 val_loss=0.8016 train_acc=0.744 val_acc=0.728 val_f1=0.729
+[cnn_noaug_dropout02] epoch 11/50 train_loss=0.7099 val_loss=0.7486 train_acc=0.760 val_acc=0.731 val_f1=0.731
+[cnn_noaug_dropout02] epoch 12/50 train_loss=0.6699 val_loss=0.9019 train_acc=0.760 val_acc=0.689 val_f1=0.674
+[cnn_noaug_dropout02] epoch 13/50 train_loss=0.7051 val_loss=0.8004 train_acc=0.754 val_acc=0.756 val_f1=0.753
+[cnn_noaug_dropout02] epoch 14/50 train_loss=0.6701 val_loss=0.8918 train_acc=0.747 val_acc=0.739 val_f1=0.737
+[cnn_noaug_dropout02] epoch 15/50 train_loss=0.6234 val_loss=0.8052 train_acc=0.779 val_acc=0.731 val_f1=0.719
+[cnn_noaug_dropout02] epoch 16/50 train_loss=0.6010 val_loss=0.7186 train_acc=0.801 val_acc=0.736 val_f1=0.728
+[cnn_noaug_dropout02] epoch 17/50 train_loss=0.5979 val_loss=0.9077 train_acc=0.764 val_acc=0.697 val_f1=0.693
+[cnn_noaug_dropout02] epoch 18/50 train_loss=0.5563 val_loss=0.8548 train_acc=0.799 val_acc=0.742 val_f1=0.737
+[cnn_noaug_dropout02] epoch 19/50 train_loss=0.6313 val_loss=0.7830 train_acc=0.792 val_acc=0.753 val_f1=0.749
+[cnn_noaug_dropout02] epoch 20/50 train_loss=0.5620 val_loss=0.9308 train_acc=0.796 val_acc=0.753 val_f1=0.749
+[cnn_noaug_dropout02] epoch 21/50 train_loss=0.4962 val_loss=0.6271 train_acc=0.844 val_acc=0.792 val_f1=0.789
+[cnn_noaug_dropout02] epoch 22/50 train_loss=0.4984 val_loss=0.8474 train_acc=0.828 val_acc=0.686 val_f1=0.689
+[cnn_noaug_dropout02] epoch 23/50 train_loss=0.5438 val_loss=0.7037 train_acc=0.810 val_acc=0.797 val_f1=0.797
+[cnn_noaug_dropout02] epoch 24/50 train_loss=0.5102 val_loss=0.7323 train_acc=0.806 val_acc=0.750 val_f1=0.753
+[cnn_noaug_dropout02] epoch 25/50 train_loss=0.5337 val_loss=1.0114 train_acc=0.807 val_acc=0.694 val_f1=0.690
+[cnn_noaug_dropout02] epoch 26/50 train_loss=0.4664 val_loss=0.7270 train_acc=0.847 val_acc=0.756 val_f1=0.749
+[cnn_noaug_dropout02] epoch 27/50 train_loss=0.4309 val_loss=0.6327 train_acc=0.847 val_acc=0.789 val_f1=0.787
+[cnn_noaug_dropout02] epoch 28/50 train_loss=0.4019 val_loss=0.7156 train_acc=0.860 val_acc=0.769 val_f1=0.758
+[cnn_noaug_dropout02] epoch 29/50 train_loss=0.4498 val_loss=0.7764 train_acc=0.832 val_acc=0.772 val_f1=0.769
+[cnn_noaug_dropout02] epoch 30/50 train_loss=0.3900 val_loss=1.0555 train_acc=0.863 val_acc=0.644 val_f1=0.622
+[cnn_noaug_dropout02] epoch 31/50 train_loss=0.3591 val_loss=0.7564 train_acc=0.882 val_acc=0.775 val_f1=0.768
+[cnn_noaug_dropout02] early stopping на эпохе 31, best=23
+== cnn_noaug_dropout02 test acc=0.782 macroF1=0.782 best_epoch=23
+[cnn_noaug_lr3e4] epoch 01/50 train_loss=1.9971 val_loss=1.7480 train_acc=0.276 val_acc=0.433 val_f1=0.341
+[cnn_noaug_lr3e4] epoch 02/50 train_loss=1.7341 val_loss=1.5889 train_acc=0.388 val_acc=0.514 val_f1=0.451
+[cnn_noaug_lr3e4] epoch 03/50 train_loss=1.5601 val_loss=1.4544 train_acc=0.471 val_acc=0.544 val_f1=0.505
+[cnn_noaug_lr3e4] epoch 04/50 train_loss=1.4424 val_loss=1.3380 train_acc=0.501 val_acc=0.531 val_f1=0.472
+[cnn_noaug_lr3e4] epoch 05/50 train_loss=1.3490 val_loss=1.2389 train_acc=0.517 val_acc=0.567 val_f1=0.542
+[cnn_noaug_lr3e4] epoch 06/50 train_loss=1.2650 val_loss=1.1676 train_acc=0.561 val_acc=0.597 val_f1=0.586
+[cnn_noaug_lr3e4] epoch 07/50 train_loss=1.2065 val_loss=1.1183 train_acc=0.596 val_acc=0.625 val_f1=0.619
+[cnn_noaug_lr3e4] epoch 08/50 train_loss=1.1442 val_loss=1.0865 train_acc=0.597 val_acc=0.631 val_f1=0.605
+[cnn_noaug_lr3e4] epoch 09/50 train_loss=1.1053 val_loss=1.0168 train_acc=0.619 val_acc=0.642 val_f1=0.639
+[cnn_noaug_lr3e4] epoch 10/50 train_loss=1.0441 val_loss=0.9848 train_acc=0.664 val_acc=0.689 val_f1=0.691
+[cnn_noaug_lr3e4] epoch 11/50 train_loss=0.9974 val_loss=0.9475 train_acc=0.651 val_acc=0.667 val_f1=0.665
+[cnn_noaug_lr3e4] epoch 12/50 train_loss=0.9290 val_loss=0.9346 train_acc=0.685 val_acc=0.706 val_f1=0.701
+[cnn_noaug_lr3e4] epoch 13/50 train_loss=0.9635 val_loss=0.8954 train_acc=0.674 val_acc=0.689 val_f1=0.687
+[cnn_noaug_lr3e4] epoch 14/50 train_loss=0.9094 val_loss=0.8991 train_acc=0.692 val_acc=0.678 val_f1=0.671
+[cnn_noaug_lr3e4] epoch 15/50 train_loss=0.8395 val_loss=0.8974 train_acc=0.707 val_acc=0.708 val_f1=0.705
+[cnn_noaug_lr3e4] epoch 16/50 train_loss=0.8511 val_loss=0.8165 train_acc=0.713 val_acc=0.742 val_f1=0.738
+[cnn_noaug_lr3e4] epoch 17/50 train_loss=0.7962 val_loss=0.8819 train_acc=0.724 val_acc=0.725 val_f1=0.724
+[cnn_noaug_lr3e4] epoch 18/50 train_loss=0.7961 val_loss=0.8325 train_acc=0.728 val_acc=0.725 val_f1=0.714
+[cnn_noaug_lr3e4] epoch 19/50 train_loss=0.8221 val_loss=0.7633 train_acc=0.728 val_acc=0.719 val_f1=0.711
+[cnn_noaug_lr3e4] epoch 20/50 train_loss=0.7326 val_loss=0.8005 train_acc=0.776 val_acc=0.761 val_f1=0.762
+[cnn_noaug_lr3e4] epoch 21/50 train_loss=0.7093 val_loss=0.7766 train_acc=0.750 val_acc=0.733 val_f1=0.729
+[cnn_noaug_lr3e4] epoch 22/50 train_loss=0.6972 val_loss=0.7646 train_acc=0.762 val_acc=0.744 val_f1=0.739
+[cnn_noaug_lr3e4] epoch 23/50 train_loss=0.7521 val_loss=0.8543 train_acc=0.753 val_acc=0.714 val_f1=0.704
+[cnn_noaug_lr3e4] epoch 24/50 train_loss=0.7379 val_loss=0.8388 train_acc=0.739 val_acc=0.717 val_f1=0.694
+[cnn_noaug_lr3e4] epoch 25/50 train_loss=0.6929 val_loss=0.7440 train_acc=0.757 val_acc=0.756 val_f1=0.753
+[cnn_noaug_lr3e4] epoch 26/50 train_loss=0.6720 val_loss=0.7427 train_acc=0.786 val_acc=0.767 val_f1=0.766
+[cnn_noaug_lr3e4] epoch 27/50 train_loss=0.6525 val_loss=0.7184 train_acc=0.768 val_acc=0.792 val_f1=0.791
+[cnn_noaug_lr3e4] epoch 28/50 train_loss=0.6098 val_loss=0.7050 train_acc=0.797 val_acc=0.769 val_f1=0.758
+[cnn_noaug_lr3e4] epoch 29/50 train_loss=0.6808 val_loss=0.7350 train_acc=0.761 val_acc=0.761 val_f1=0.754
+[cnn_noaug_lr3e4] epoch 30/50 train_loss=0.6174 val_loss=0.7516 train_acc=0.806 val_acc=0.744 val_f1=0.734
+[cnn_noaug_lr3e4] epoch 31/50 train_loss=0.5746 val_loss=0.7201 train_acc=0.810 val_acc=0.778 val_f1=0.776
+[cnn_noaug_lr3e4] epoch 32/50 train_loss=0.5576 val_loss=0.6968 train_acc=0.826 val_acc=0.794 val_f1=0.795
+[cnn_noaug_lr3e4] epoch 33/50 train_loss=0.5633 val_loss=0.7030 train_acc=0.806 val_acc=0.764 val_f1=0.763
+[cnn_noaug_lr3e4] epoch 34/50 train_loss=0.5586 val_loss=0.7252 train_acc=0.806 val_acc=0.758 val_f1=0.746
+[cnn_noaug_lr3e4] epoch 35/50 train_loss=0.5649 val_loss=0.7343 train_acc=0.819 val_acc=0.747 val_f1=0.746
+[cnn_noaug_lr3e4] epoch 36/50 train_loss=0.5056 val_loss=0.6537 train_acc=0.840 val_acc=0.783 val_f1=0.780
+[cnn_noaug_lr3e4] epoch 37/50 train_loss=0.5086 val_loss=0.7336 train_acc=0.857 val_acc=0.764 val_f1=0.763
+[cnn_noaug_lr3e4] epoch 38/50 train_loss=0.5111 val_loss=0.6564 train_acc=0.831 val_acc=0.803 val_f1=0.804
+[cnn_noaug_lr3e4] epoch 39/50 train_loss=0.5507 val_loss=0.7258 train_acc=0.819 val_acc=0.767 val_f1=0.759
+[cnn_noaug_lr3e4] epoch 40/50 train_loss=0.5099 val_loss=0.7548 train_acc=0.839 val_acc=0.781 val_f1=0.780
+[cnn_noaug_lr3e4] epoch 41/50 train_loss=0.4590 val_loss=0.6690 train_acc=0.860 val_acc=0.769 val_f1=0.772
+[cnn_noaug_lr3e4] epoch 42/50 train_loss=0.4618 val_loss=0.6721 train_acc=0.850 val_acc=0.778 val_f1=0.766
+[cnn_noaug_lr3e4] epoch 43/50 train_loss=0.4741 val_loss=0.6404 train_acc=0.863 val_acc=0.808 val_f1=0.805
+[cnn_noaug_lr3e4] epoch 44/50 train_loss=0.4579 val_loss=0.6208 train_acc=0.853 val_acc=0.806 val_f1=0.805
+[cnn_noaug_lr3e4] epoch 45/50 train_loss=0.4408 val_loss=0.6790 train_acc=0.857 val_acc=0.764 val_f1=0.751
+[cnn_noaug_lr3e4] epoch 46/50 train_loss=0.4616 val_loss=0.7769 train_acc=0.846 val_acc=0.786 val_f1=0.781
+[cnn_noaug_lr3e4] epoch 47/50 train_loss=0.4667 val_loss=0.8448 train_acc=0.851 val_acc=0.742 val_f1=0.727
+[cnn_noaug_lr3e4] epoch 48/50 train_loss=0.4199 val_loss=0.8251 train_acc=0.860 val_acc=0.728 val_f1=0.725
+[cnn_noaug_lr3e4] epoch 49/50 train_loss=0.4100 val_loss=0.7075 train_acc=0.887 val_acc=0.767 val_f1=0.768
+[cnn_noaug_lr3e4] epoch 50/50 train_loss=0.4204 val_loss=0.6278 train_acc=0.858 val_acc=0.808 val_f1=0.809
+== cnn_noaug_lr3e4 test acc=0.810 macroF1=0.807 best_epoch=50
+[cnn_noaug_adamw] epoch 01/50 train_loss=1.9164 val_loss=1.6527 train_acc=0.299 val_acc=0.461 val_f1=0.394
+[cnn_noaug_adamw] epoch 02/50 train_loss=1.5666 val_loss=1.4028 train_acc=0.444 val_acc=0.506 val_f1=0.462
+[cnn_noaug_adamw] epoch 03/50 train_loss=1.3382 val_loss=1.2925 train_acc=0.531 val_acc=0.536 val_f1=0.509
+[cnn_noaug_adamw] epoch 04/50 train_loss=1.2405 val_loss=1.2216 train_acc=0.537 val_acc=0.542 val_f1=0.505
+[cnn_noaug_adamw] epoch 05/50 train_loss=1.1493 val_loss=1.1000 train_acc=0.593 val_acc=0.606 val_f1=0.562
+[cnn_noaug_adamw] epoch 06/50 train_loss=1.1225 val_loss=0.9807 train_acc=0.594 val_acc=0.625 val_f1=0.606
+[cnn_noaug_adamw] epoch 07/50 train_loss=1.0229 val_loss=0.9602 train_acc=0.640 val_acc=0.669 val_f1=0.655
+[cnn_noaug_adamw] epoch 08/50 train_loss=0.9701 val_loss=0.9458 train_acc=0.646 val_acc=0.667 val_f1=0.644
+[cnn_noaug_adamw] epoch 09/50 train_loss=0.9261 val_loss=0.8904 train_acc=0.665 val_acc=0.711 val_f1=0.709
+[cnn_noaug_adamw] epoch 10/50 train_loss=0.8470 val_loss=0.8769 train_acc=0.706 val_acc=0.747 val_f1=0.742
+[cnn_noaug_adamw] epoch 11/50 train_loss=0.8022 val_loss=0.7660 train_acc=0.715 val_acc=0.725 val_f1=0.724
+[cnn_noaug_adamw] epoch 12/50 train_loss=0.7432 val_loss=0.8573 train_acc=0.740 val_acc=0.706 val_f1=0.693
+[cnn_noaug_adamw] epoch 13/50 train_loss=0.7855 val_loss=0.9066 train_acc=0.728 val_acc=0.692 val_f1=0.690
+[cnn_noaug_adamw] epoch 14/50 train_loss=0.7536 val_loss=0.8782 train_acc=0.735 val_acc=0.728 val_f1=0.716
+[cnn_noaug_adamw] epoch 15/50 train_loss=0.6832 val_loss=0.7057 train_acc=0.764 val_acc=0.769 val_f1=0.768
+[cnn_noaug_adamw] epoch 16/50 train_loss=0.6860 val_loss=0.7455 train_acc=0.762 val_acc=0.733 val_f1=0.725
+[cnn_noaug_adamw] epoch 17/50 train_loss=0.6647 val_loss=0.7589 train_acc=0.768 val_acc=0.753 val_f1=0.751
+[cnn_noaug_adamw] epoch 18/50 train_loss=0.6340 val_loss=0.7752 train_acc=0.781 val_acc=0.761 val_f1=0.752
+[cnn_noaug_adamw] epoch 19/50 train_loss=0.6966 val_loss=0.7012 train_acc=0.762 val_acc=0.778 val_f1=0.770
+[cnn_noaug_adamw] epoch 20/50 train_loss=0.6202 val_loss=0.8499 train_acc=0.793 val_acc=0.772 val_f1=0.773
+[cnn_noaug_adamw] epoch 21/50 train_loss=0.5943 val_loss=0.6699 train_acc=0.789 val_acc=0.778 val_f1=0.773
+[cnn_noaug_adamw] epoch 22/50 train_loss=0.5868 val_loss=0.6673 train_acc=0.801 val_acc=0.761 val_f1=0.760
+[cnn_noaug_adamw] epoch 23/50 train_loss=0.6361 val_loss=0.9120 train_acc=0.779 val_acc=0.697 val_f1=0.690
+[cnn_noaug_adamw] epoch 24/50 train_loss=0.6020 val_loss=0.7102 train_acc=0.782 val_acc=0.722 val_f1=0.705
+[cnn_noaug_adamw] epoch 25/50 train_loss=0.5388 val_loss=1.0178 train_acc=0.796 val_acc=0.672 val_f1=0.667
+[cnn_noaug_adamw] epoch 26/50 train_loss=0.5493 val_loss=0.6801 train_acc=0.807 val_acc=0.778 val_f1=0.779
+[cnn_noaug_adamw] epoch 27/50 train_loss=0.5563 val_loss=0.6178 train_acc=0.796 val_acc=0.800 val_f1=0.801
+[cnn_noaug_adamw] epoch 28/50 train_loss=0.4776 val_loss=0.6615 train_acc=0.838 val_acc=0.786 val_f1=0.776
+[cnn_noaug_adamw] epoch 29/50 train_loss=0.5534 val_loss=0.8798 train_acc=0.794 val_acc=0.731 val_f1=0.729
+[cnn_noaug_adamw] epoch 30/50 train_loss=0.4941 val_loss=0.6443 train_acc=0.824 val_acc=0.775 val_f1=0.760
+[cnn_noaug_adamw] epoch 31/50 train_loss=0.4270 val_loss=0.6954 train_acc=0.863 val_acc=0.808 val_f1=0.805
+[cnn_noaug_adamw] epoch 32/50 train_loss=0.4164 val_loss=0.6284 train_acc=0.853 val_acc=0.811 val_f1=0.810
+[cnn_noaug_adamw] epoch 33/50 train_loss=0.4588 val_loss=0.6792 train_acc=0.850 val_acc=0.764 val_f1=0.764
+[cnn_noaug_adamw] epoch 34/50 train_loss=0.4573 val_loss=0.7265 train_acc=0.844 val_acc=0.792 val_f1=0.775
+[cnn_noaug_adamw] epoch 35/50 train_loss=0.3930 val_loss=0.8058 train_acc=0.871 val_acc=0.739 val_f1=0.747
+[cnn_noaug_adamw] epoch 36/50 train_loss=0.3881 val_loss=0.6531 train_acc=0.881 val_acc=0.778 val_f1=0.768
+[cnn_noaug_adamw] epoch 37/50 train_loss=0.3972 val_loss=0.5944 train_acc=0.860 val_acc=0.803 val_f1=0.800
+[cnn_noaug_adamw] epoch 38/50 train_loss=0.4116 val_loss=0.6621 train_acc=0.858 val_acc=0.792 val_f1=0.788
+[cnn_noaug_adamw] epoch 39/50 train_loss=0.4266 val_loss=0.6235 train_acc=0.844 val_acc=0.800 val_f1=0.795
+[cnn_noaug_adamw] epoch 40/50 train_loss=0.4131 val_loss=0.6593 train_acc=0.847 val_acc=0.811 val_f1=0.811
+[cnn_noaug_adamw] epoch 41/50 train_loss=0.3677 val_loss=0.6600 train_acc=0.882 val_acc=0.792 val_f1=0.792
+[cnn_noaug_adamw] epoch 42/50 train_loss=0.3338 val_loss=0.6461 train_acc=0.885 val_acc=0.794 val_f1=0.784
+[cnn_noaug_adamw] epoch 43/50 train_loss=0.3704 val_loss=0.6818 train_acc=0.871 val_acc=0.789 val_f1=0.790
+[cnn_noaug_adamw] epoch 44/50 train_loss=0.3549 val_loss=0.7675 train_acc=0.879 val_acc=0.781 val_f1=0.778
+[cnn_noaug_adamw] epoch 45/50 train_loss=0.3698 val_loss=0.6114 train_acc=0.868 val_acc=0.806 val_f1=0.799
+[cnn_noaug_adamw] epoch 46/50 train_loss=0.3515 val_loss=0.6275 train_acc=0.879 val_acc=0.800 val_f1=0.801
+[cnn_noaug_adamw] epoch 47/50 train_loss=0.4141 val_loss=0.7838 train_acc=0.854 val_acc=0.753 val_f1=0.727
+[cnn_noaug_adamw] epoch 48/50 train_loss=0.3552 val_loss=0.6270 train_acc=0.883 val_acc=0.803 val_f1=0.803
+[cnn_noaug_adamw] early stopping на эпохе 48, best=40
+== cnn_noaug_adamw test acc=0.807 macroF1=0.804 best_epoch=40
+Best CNN: cnn_noaug_bs16 ResNet augment: False
+{
+  "best_cnn": "cnn_noaug_bs16",
+  "resnet_augment": false,
+  "cnn_mean": [
+    0.7171086072921753,
+    0.7171086072921753,
+    0.7171086072921753
+  ],
+  "cnn_std": [
+    0.06442023813724518,
+    0.06442023813724518,
+    0.06442023813724518
+  ],
+  "runs": [
+    {
+      "name": "cnn_no_aug",
+      "family": "cnn",
+      "best_epoch": 27,
+      "best_val_macro_f1": 0.8043150926921788,
+      "test_accuracy": 0.7986111111111112,
+      "test_macro_f1": 0.7956633791898787
+    },
+    {
+      "name": "cnn_aug_relu_bs32",
+      "family": "cnn",
+      "best_epoch": 44,
+      "best_val_macro_f1": 0.7239738302572329,
+      "test_accuracy": 0.7166666666666667,
+      "test_macro_f1": 0.7141256718913324
+    },
+    {
+      "name": "cnn_aug_leaky_bs32",
+      "family": "cnn",
+      "best_epoch": 15,
+      "best_val_macro_f1": 0.6033603809478025,
+      "test_accuracy": 0.6222222222222222,
+      "test_macro_f1": 0.6088366635474894
+    },
+    {
+      "name": "cnn_aug_gelu_bs32",
+      "family": "cnn",
+      "best_epoch": 50,
+      "best_val_macro_f1": 0.7513505755138717,
+      "test_accuracy": 0.7444444444444445,
+      "test_macro_f1": 0.7449915507929625
+    },
+    {
+      "name": "cnn_noaug_bs16",
+      "family": "cnn",
+      "best_epoch": 37,
+      "best_val_macro_f1": 0.8279368684595144,
+      "test_accuracy": 0.8138888888888889,
+      "test_macro_f1": 0.8112753885170452
+    },
+    {
+      "name": "cnn_noaug_bs64",
+      "family": "cnn",
+      "best_epoch": 22,
+      "best_val_macro_f1": 0.7749078036620236,
+      "test_accuracy": 0.7875,
+      "test_macro_f1": 0.7818516685521831
+    },
+    {
+      "name": "cnn_noaug_dropout02",
+      "family": "cnn",
+      "best_epoch": 23,
+      "best_val_macro_f1": 0.7972797351494235,
+      "test_accuracy": 0.7819444444444444,
+      "test_macro_f1": 0.7818170915460346
+    },
+    {
+      "name": "cnn_noaug_lr3e4",
+      "family": "cnn",
+      "best_epoch": 50,
+      "best_val_macro_f1": 0.8089797492970802,
+      "test_accuracy": 0.8097222222222222,
+      "test_macro_f1": 0.8074862801406888
+    },
+    {
+      "name": "cnn_noaug_adamw",
+      "family": "cnn",
+      "best_epoch": 40,
+      "best_val_macro_f1": 0.8109499407954208,
+      "test_accuracy": 0.8069444444444445,
+      "test_macro_f1": 0.8043327991501315
+    }
+  ]
+}

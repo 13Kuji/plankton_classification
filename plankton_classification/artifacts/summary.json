@@ -1,0 +1,88 @@
+{
+  "best_cnn": "cnn_noaug_bs16",
+  "resnet_augment": false,
+  "cnn_mean": [
+    0.7171086072921753,
+    0.7171086072921753,
+    0.7171086072921753
+  ],
+  "cnn_std": [
+    0.06442023813724518,
+    0.06442023813724518,
+    0.06442023813724518
+  ],
+  "runs": [
+    {
+      "name": "cnn_no_aug",
+      "family": "cnn",
+      "best_epoch": 27,
+      "best_val_macro_f1": 0.8043150926921788,
+      "test_accuracy": 0.7986111111111112,
+      "test_macro_f1": 0.7956633791898787
+    },
+    {
+      "name": "cnn_aug_relu_bs32",
+      "family": "cnn",
+      "best_epoch": 44,
+      "best_val_macro_f1": 0.7239738302572329,
+      "test_accuracy": 0.7166666666666667,
+      "test_macro_f1": 0.7141256718913324
+    },
+    {
+      "name": "cnn_aug_leaky_bs32",
+      "family": "cnn",
+      "best_epoch": 15,
+      "best_val_macro_f1": 0.6033603809478025,
+      "test_accuracy": 0.6222222222222222,
+      "test_macro_f1": 0.6088366635474894
+    },
+    {
+      "name": "cnn_aug_gelu_bs32",
+      "family": "cnn",
+      "best_epoch": 50,
+      "best_val_macro_f1": 0.7513505755138717,
+      "test_accuracy": 0.7444444444444445,
+      "test_macro_f1": 0.7449915507929625
+    },
+    {
+      "name": "cnn_noaug_bs16",
+      "family": "cnn",
+      "best_epoch": 37,
+      "best_val_macro_f1": 0.8279368684595144,
+      "test_accuracy": 0.8138888888888889,
+      "test_macro_f1": 0.8112753885170452
+    },
+    {
+      "name": "cnn_noaug_bs64",
+      "family": "cnn",
+      "best_epoch": 22,
+      "best_val_macro_f1": 0.7749078036620236,
+      "test_accuracy": 0.7875,
+      "test_macro_f1": 0.7818516685521831
+    },
+    {
+      "name": "cnn_noaug_dropout02",
+      "family": "cnn",
+      "best_epoch": 23,
+      "best_val_macro_f1": 0.7972797351494235,
+      "test_accuracy": 0.7819444444444444,
+      "test_macro_f1": 0.7818170915460346
+    },
+    {
+      "name": "cnn_noaug_lr3e4",
+      "family": "cnn",
+      "best_epoch": 50,
+      "best_val_macro_f1": 0.8089797492970802,
+      "test_accuracy": 0.8097222222222222,
+      "test_macro_f1": 0.8074862801406888
+    },
+    {
+      "name": "cnn_noaug_adamw",
+      "family": "cnn",
+      "best_epoch": 40,
+      "best_val_macro_f1": 0.8109499407954208,
+      "test_accuracy": 0.8069444444444445,
+      "test_macro_f1": 0.8043327991501315
+    }
+  ]
+}
